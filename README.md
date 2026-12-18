@@ -34,3 +34,6 @@ Butik Serenita – PHP &amp; MySQL E-Ticaret Web Uygulaması
 <img width="1690" height="886" alt="image" src="https://github.com/user-attachments/assets/6ade6e17-fb3c-4022-974a-fb402362fd0c" />
 
 <img width="1313" height="912" alt="image" src="https://github.com/user-attachments/assets/849715fb-1900-4e67-bc7d-9f8a38afc41e" />
+
+<img width="1756" height="743" alt="image" src="https://github.com/user-attachments/assets/20b01018-af29-44aa-b2b0-feba41620cc3" />
+
